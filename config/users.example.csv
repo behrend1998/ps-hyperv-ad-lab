@@ -1,0 +1,5 @@
+GivenName;Surname;SamAccountName;Department;GroupName
+Max;Mustermann;m.mustermann;IT;GG_IT_Admins
+Anna;Meier;a.meier;Vertrieb;GG_Vertrieb_Users
+Lukas;Schmidt;l.schmidt;Verwaltung;GG_Verwaltung_Users
+Julia;Weber;j.weber;IT;GG_IT_Admins

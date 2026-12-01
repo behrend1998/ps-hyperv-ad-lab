@@ -1,0 +1,13 @@
+{
+  "LabRootPath": "C:\\HyperV-Labs",
+  "SwitchName": "vSwitch-Lab-Internal",
+  "NatName": "NAT-HyperV-Lab",
+  "SubnetCidr": "192.168.10.0/24",
+  "GatewayIP": "192.168.10.1",
+  "DomainName": "corp.local",
+  "DomainNetBios": "CORP",
+  "DcIp": "192.168.10.10",
+  "MemberServerIp": "192.168.10.20",
+  "DhcpScopeStart": "192.168.10.100",
+  "DhcpScopeEnd": "192.168.10.200"
+}

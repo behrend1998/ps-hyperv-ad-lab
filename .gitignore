@@ -1,0 +1,11 @@
+# Lokale Lab-Konfigurationen & VHDX/ISO-Dateien
+config/lab.local.json
+config/users.local.csv
+*.vhdx
+*.vhd
+*.iso
+
+# OS & Editor
+Thumbs.db
+.vscode/
+*.log
