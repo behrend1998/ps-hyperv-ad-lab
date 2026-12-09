@@ -84,7 +84,7 @@ ps-hyperv-ad-lab/
 
 ---
 
-## Best-Practice-Highlights
+## Wichtige Grundsätze im Aufbau
 
 * **Netzwerk-Isolation:** Durch `-SwitchType Internal` + `New-NetNat` sind DHCP-Kollisionen mit dem Heimnetz ausgeschlossen.
 * **Speicherschonung:** Unterstützung für **Differencing Disks** (Parent/Child-VHDX) und **Dynamic Memory** (1–4 GB RAM).
