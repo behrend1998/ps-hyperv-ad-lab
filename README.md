@@ -96,5 +96,4 @@ ps-hyperv-ad-lab/
 
 ## Autor
 
-**Jan Behrend** – Angehender Fachinformatiker für Systemintegration (FISI)  
-Fokus: Hyper-V-Virtualisierung, Windows Server, Active Directory, Netzwerktechnik & PowerShell-Automatisierung.
+**Jan Behrend** – [github.com/behrend1998](https://github.com/behrend1998)
